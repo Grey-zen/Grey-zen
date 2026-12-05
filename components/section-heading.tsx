@@ -1,0 +1,1 @@
+export function SectionHeading({eyebrow,title,text,light=false}:{eyebrow:string;title:React.ReactNode;text?:string;light?:boolean}){return <div className={light?"section-heading section-heading-light":"section-heading"}><p className="eyebrow">{eyebrow}</p><h2>{title}</h2>{text&&<p className="section-heading-text">{text}</p>}</div>}
