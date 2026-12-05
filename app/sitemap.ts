@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";export default function sitemap():MetadataRoute.Sitemap{const base="https://grey-zen.github.io";const paths=["","/about","/services","/products","/projects","/gallery","/blog","/contact"];return paths.map(path=>({url:base+path,lastModified:new Date(),changeFrequency:path===""?"weekly":"monthly",priority:path===""?1:0.7}))}
